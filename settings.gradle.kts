@@ -1,4 +1,3 @@
-// Generated with AI assistance (Claude Code, Claude Opus 5.5); reviewed by group
 pluginManagement {
     repositories {
         google()
@@ -6,7 +5,6 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
-
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
@@ -14,6 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-
-rootProject.name = "SignalTrail"
+rootProject.name = "NetMeasure"
 include(":app")

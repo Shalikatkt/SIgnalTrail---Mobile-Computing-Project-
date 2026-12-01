@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Strict black-and-white theme, framework only (no AndroidX / Material library) -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorPrimary">#FF000000</item>
+        <item name="android:colorPrimaryDark">#FFFFFFFF</item>
+        <item name="android:colorAccent">#FF000000</item>
+        <item name="android:colorControlNormal">#FF000000</item>
+        <item name="android:colorControlActivated">#FF000000</item>
+        <item name="android:colorEdgeEffect">#FF000000</item>
+        <item name="android:textColorPrimary">#FF000000</item>
+        <item name="android:statusBarColor">#FFFFFFFF</item>
+        <item name="android:navigationBarColor">#FFFFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
